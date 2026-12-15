@@ -1,4 +1,4 @@
-# GrenXKontlV2 — Development and verification status
+# XakaXyz — Development and verification status
 
 This report describes checks performed in the packaging environment. It distinguishes code checks from checks that require third-party dependencies or a live WhatsApp account.
 
