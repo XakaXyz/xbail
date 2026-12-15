@@ -43,7 +43,7 @@ Membutuhkan Node.js 20+ (paket ini hanya ESM; lihat [Impor](#impor)).
 Dari npm registry (setelah dipublikasikan):
 
 ```bash
-npm install @XamaXyzgrenxkontlv2/baileys
+npm install @XakaXyz/baileys
 ```
 
 Langsung dari GitHub:
