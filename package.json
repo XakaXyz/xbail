@@ -1,8 +1,8 @@
 {
-  "name": "@poucode/baileys",
+  "name": "@XakaXyz/baileys",
   "type": "module",
   "version": "2.0.1",
-  "description": "WaBail — GRENXHARIMAU fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs, SQLite auth state, native rich message support, anti-ban sender, and anti-crash protection",
+  "description": "WaBail — XakaXyz fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs, SQLite auth state, native rich message support, anti-ban sender, and anti-crash protection",
   "keywords": [
     "poucode", "baileys", "whatsapp", "whatsapp-api", "whatsapp-web",
     "wa-bot", "whatsapp bot", "wabail", "whatsapp-bot", "rich-message",
