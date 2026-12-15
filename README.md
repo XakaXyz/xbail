@@ -1,7 +1,7 @@
-<div align='center'>GrenXKontlV2</div>
+<div align='center'>XakaXyz</div>
 
 <p align="center">
-  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/zpmk7pic40.jpg" width="180" alt="GrenXKontlV2"/>
+  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/smbe4tut4y.jpg" width="180" alt="XakaXyz"/>
 </p>
 
 ---
@@ -11,7 +11,7 @@
 ![source](https://img.shields.io/badge/source-GitHub-black.svg)
 ![node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)
 
-Pustaka WebSockets untuk berinteraksi dengan WhatsApp Web, dikelola dengan merek GrenXKontlV2.
+Pustaka WebSockets untuk berinteraksi dengan WhatsApp Web, dikelola dengan merek XakaXyz.
 Proyek ini merupakan fork yang dibangun di atas Baileys oleh WhiskeySockets.
 
 </div>
@@ -43,20 +43,20 @@ Membutuhkan Node.js 20+ (paket ini hanya ESM; lihat [Impor](#impor)).
 Dari npm registry (setelah dipublikasikan):
 
 ```bash
-npm install @grenxkontlv2/baileys
+npm install @XamaXyzgrenxkontlv2/baileys
 ```
 
 Langsung dari GitHub:
 
 ```bash
-npm install github:GrenXKontlV2/Baileys
+npm install github:XakaXyz/Baileys
 ```
 
 Atau tambahkan ke package.json secara manual:
 
 ```json
 "dependencies": {
-  "@grenxkontlv2/baileys": "latest"
+  "@XakaXyzGrenxkontlv2/baileys": "latest"
 }
 ```
 
@@ -66,7 +66,7 @@ mengarah ke fork ini:
 
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "npm:@grenxkontlv2/baileys"
+  "@whiskeysockets/baileys": "npm:@XakaXyz/baileys"
 }
 ```
 
@@ -76,7 +76,7 @@ mengarahkannya ke fork ini di balik layar.
 Kamu juga bisa pin ke branch atau commit tertentu:
 
 ```bash
-npm install github:GrenXKontlV2/Baileys#main
+npm install github:XakaXyzGrenxkontlv2/Baileys#main
 ```
 
 ---
@@ -86,7 +86,7 @@ Impor
 ESM (berfungsi di semua versi Node.js yang didukung):
 
 ```javascript
-import makeWASocket, { Browsers, DisconnectReason } from '@grenxkontlv2/baileys';
+import makeWASocket, { Browsers, DisconnectReason } from '@XakaXyz/baileys';
 ```
 
 CommonJS: paket ini hanya ESM, jadi require() hanya berfungsi di Node.js 22.12+ atau 20.19+
@@ -95,7 +95,7 @@ CommonJS: paket ini hanya ESM, jadi require() hanya berfungsi di Node.js 22.12+ 
 ```javascript
 const {
   default: makeWASocket,
-} = require('@grenxkontlv2/baileys');
+} = require('@XakaXyz/baileys');
 ```
 
 ---
@@ -108,7 +108,7 @@ Dengan QR Code
 const {
   default: makeWASocket,
   Browsers
-} = require('@grenxkontlv2/baileys');
+} = require('@XakaXyz/baileys');
 
 const client = makeWASocket({
   browser: Browsers.grenxkontlv2('Chrome')
@@ -127,13 +127,13 @@ const {
   default: makeWASocket,
   fetchLatestWAWebVersion,
   Browsers
-} = require('@grenxkontlv2/baileys');
+} = require('@XakaXyz/baileys');
 
 async function start() {
   const { version } = await fetchLatestWAWebVersion();
 
   const client = makeWASocket({
-    browser: Browsers.grenxkontlv2('Chrome'),
+    browser: Browsers.XakaXyz('Chrome'),
     printQRInTerminal: false,
     version,
     aiLabel: false
@@ -266,7 +266,7 @@ Menyimpan Data
 const {
   default: makeWASocket,
   makeInMemoryStore
-} = require('@grenxkontlv2/baileys');
+} = require('@XakaXyz/baileys');
 const pino = require('pino');
 
 const store = makeInMemoryStore({
@@ -299,19 +299,19 @@ mengirim dari aplikasi WhatsApp resmi.
 
 ```javascript
 await client.relayMessage(m.chat, {
-  conversation: "Hello from GrenXKontlV2"
+  conversation: "Hello from XakaXyz"
 }, {
   noSelfSync: true
 });
 
 await client.relayMessage(m.chat, {
-  conversation: "Hello from GrenXKontlV2"
+  conversation: "Hello from XakaXyz"
 }, {
   noSelfSync: false
 });
 
 await client.sendMessage(m.chat, {
-  text: "Hello from GrenXKontlV2"
+  text: "Hello from XakaXyz"
 }, {
   noSelfSync: true
 });
@@ -568,7 +568,7 @@ await client.statusMention(m.chat, {
 
 Fitur Gabungan (1.1.0)
 
-GrenXKontlV2 1.1.0 menggabungkan lapisan tambahan dari fork wbails di atas inti GrenXKontlV2:
+XakaXyz 1.1.0 menggabungkan lapisan tambahan dari fork wbails di atas inti XakaXyz:
 
 · Lapisan privasi, interop, GraphQL/Wamo, dan message-builder sock.* (lihat
 lib/Socket/privacy.js, interop.js, graphql.js, message-builder.js).
@@ -605,7 +605,7 @@ melempar 421 alih-alih diam-diam melaporkan sukses.
 
 Kredit
 
-GrenXKontlV2 adalah fork dari Baileys, yang awalnya dibuat oleh
+XakaXyz adalah fork dari Baileys, yang awalnya dibuat oleh
 Adhiraj Singh dan dikelola oleh komunitas WhiskeySockets.
 Semua kredit untuk implementasi protokol dasar diberikan kepada penulis dan kontributor asli.
 Lihat LICENSE untuk teks lisensi lengkap dan pemberitahuan hak cipta.
@@ -630,7 +630,7 @@ Modul auto-reply tersedia melalui export utama dan dapat langsung dipasang ke ev
 `messages.upsert` pada socket Baileys:
 
 ```javascript
-import makeWASocket, { attachSocketAutoReply } from '@poucode/baileys';
+import makeWASocket, { attachSocketAutoReply } from '@XakaXyz/baileys';
 
 const sock = makeWASocket({ auth: state, logger });
 const autoReply = attachSocketAutoReply(sock, {
@@ -661,7 +661,7 @@ secara persisten; daftarkan kembali aturan saat aplikasi dijalankan.
 GrenXKontlV2 menyediakan helper pembuat native-flow WhatsApp dan method pengiriman langsung pada socket. Native-flow dikirim melalui jalur `relayMessage` milik socket, bukan hanya mengembalikan object payload.
 
 ```js
-import makeWASocket from '@poucode/baileys'
+import makeWASocket from '@XakaXyz/baileys'
 
 const sock = makeWASocket(config)
 
@@ -694,7 +694,7 @@ await sock.sendCarouselMessage(jid, { text: 'Produk', cards: [
 ] })
 ```
 
-Helper payload juga dapat diimpor terpisah melalui `@poucode/baileys/interactive`. Fungsi helper memvalidasi jumlah tombol native-flow (1-3), field wajib, JSON button, dan URL HTTP/HTTPS sebelum payload dikirim.
+Helper payload juga dapat diimpor terpisah melalui `@XakaXyz/baileys/interactive`. Fungsi helper memvalidasi jumlah tombol native-flow (1-3), field wajib, JSON button, dan URL HTTP/HTTPS sebelum payload dikirim.
 
 Socket methods: `sendButtonsMessage`, `sendListMessage`, `sendNativeFlowMessage`, `sendQuickReplyMessage`, `sendUrlButtonsMessage`, `sendCopyCodeMessage`, `sendCallButtonMessage`, `sendCombinedButtonsMessage`, dan `sendCarouselMessage`.
 
