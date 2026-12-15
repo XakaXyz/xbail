@@ -56,7 +56,7 @@ Atau tambahkan ke package.json secara manual:
 
 ```json
 "dependencies": {
-  "@XakaXyzGrenxkontlv2/baileys": "latest"
+  "@XakaXyz/baileys": "latest"
 }
 ```
 
@@ -76,7 +76,7 @@ mengarahkannya ke fork ini di balik layar.
 Kamu juga bisa pin ke branch atau commit tertentu:
 
 ```bash
-npm install github:XakaXyzGrenxkontlv2/Baileys#main
+npm install github:XakaXyz/Baileys#main
 ```
 
 ---
@@ -111,7 +111,7 @@ const {
 } = require('@XakaXyz/baileys');
 
 const client = makeWASocket({
-  browser: Browsers.grenxkontlv2('Chrome')
+  browser: Browsers.XakaXyz('Chrome')
 });
 
 client.ev.on('connection.update', ({ connection, qr }) => {
