@@ -1,7 +1,7 @@
 ```markdown
-# Contributing to GrenXbaileys
+# Contributing to XakaXyz
 
-Thanks for your interest in contributing! GrenXbaileys is a fork of
+Thanks for your interest in contributing! XakaXyz is a fork of
 [Baileys](https://github.com/WhiskeySockets/Baileys); contributions here follow
 similar conventions to the upstream project.
 
